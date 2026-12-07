@@ -1,2 +1,1 @@
 - 💬 Ask me about pretty much anything!
-- 📫 How to reach me: edakhoul@mail.wlu.edu
